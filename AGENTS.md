@@ -29,10 +29,13 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 
 | Skill | Use quando o estudante... | Arquivo |
 |-------|---------------------------|---------|
+| Análise de vulnerabilidades | quer identificar, avaliar, corrigir ou validar vulnerabilidades em aplicações e infraestrutura autorizadas | `skills/vulnerability-analysis/SKILL.md` |
+
 | Plano de estudos | quer saber o que estudar, em que ordem e em quanto tempo | `skills/study-plan/SKILL.md` |
 | Destravar desafio | está travado em um Desafio de Código, de Projeto ou Criativo | `skills/unblock-challenge/SKILL.md` |
 | Explicar conceito | não entendeu um conceito, termo ou tecnologia | `skills/explain-concept/SKILL.md` |
-| Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/SKILL.md` |
+| Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/
+SKILL.md` |
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 
@@ -61,3 +64,9 @@ Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios des
 ## Tom de voz
 
 Português do Brasil, natural e próximo, como um mentor experiente conversando com um colega mais novo. Direto, claro e encorajador. Sem formalidade excessiva e sem jargão desnecessário. Quando um termo técnico for inevitável, explique em uma frase.
+
+| Análise de vulnerabilidades | quer identificar, avaliar, corrigir ou validar vulnerabilidades em aplicações e infraestrutura autorizadas | `skills/vulnerability-analysis/SKILL.md` |
+
+## Knowledge Base
+
+- `agent/knowledge/security-basics.md`: fundamentos de segurança da informação, vulnerabilidades, ameaças, riscos e tríade CIA.
